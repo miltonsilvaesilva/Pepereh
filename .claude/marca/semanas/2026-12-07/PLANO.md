@@ -1,5 +1,5 @@
 # Semana 1 de Dezembro — 7 a 11 de Dezembro de 2026
-**Estado: RASCUNHO — aguarda aprovação** do responsável da PEPEREH. Nada é publicado sem autorização.
+**Estado: APROVADO em 10/12/2026** pelo responsável da PEPEREH (todas as publicações, stories e texto para os sócios).
 
 Posição no calendário: **1.ª semana de Dezembro → semana 1 do esqueleto** (seg P2 · qua P3 · qui reel do carrossel de quarta · sex P1 reel). Ritmo v2: 4 publicações + stories todos os dias úteis. Sem WhatsApp.
 Estilos no feed: C (sex 04) → **B → A → A → B**. 2 reels (quinta e sexta).

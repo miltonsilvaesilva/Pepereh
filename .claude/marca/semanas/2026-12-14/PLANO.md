@@ -1,5 +1,5 @@
 # Semana 2 de Dezembro — 14 a 18 de Dezembro de 2026
-**Estado: RASCUNHO — aguarda aprovação** do responsável da PEPEREH. Nada é publicado sem autorização.
+**Estado: APROVADO em 10/12/2026** pelo responsável da PEPEREH (todas as publicações, stories e texto para os sócios).
 
 Posição no calendário: **semana 2 do esqueleto** (seg P2 Segunda Digital · qua P4 · qui reel da Segunda Digital · sex P5). Ritmo v2: 4 publicações + stories todos os dias úteis. Sem WhatsApp.
 Estilos no feed: B (sex 11) → **B → A → B → C**. 2 reels (quarta e quinta).
@@ -31,7 +31,7 @@ Hora sugerida: **12h30** (Luanda). Agendar no **Meta Business Suite** (Instagram
 
 ## Quarta, 16/12 — Reel + imagem «E se perdesse tudo amanhã? A regra 3-2-1» (pilar 4 · estilo A)
 **Vídeo:** `qua16-reel.mp4` (18 s, 9:16) · capa: `qua16-reel-cena-1.png`
-**Alternativa (imagem única):** `qua16-imagem.png` — escolha uma das duas.
+**Alternativa (imagem única):** `qua16-imagem.png` — usar o reel (aprovado); a imagem fica de reserva.
 **Som:** faixa instrumental da biblioteca do Instagram/Facebook.
 
 **Legenda Instagram:**
